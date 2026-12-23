@@ -14,3 +14,7 @@
 	path = vitro-shot
 	url = https://github.com/jvwaldrich0/vitro-shot.git
 	branch = main
+[submodule "vitro-themes"]
+	path = vitro-themes
+	url = https://github.com/jvwaldrich0/vitro-themes.git
+	branch = main

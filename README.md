@@ -8,6 +8,7 @@ Applications of dark and light glass for KDE Plasma 6, in one place. Each one li
 | [vitro-disks](https://github.com/jvwaldrich0/vitro-disks) | A partition manager with the engine of GParted |
 | [vitro-connect](https://github.com/jvwaldrich0/vitro-connect) | A window for KDE Connect |
 | [vitro-shot](https://github.com/jvwaldrich0/vitro-shot) | Screenshots with the tools and the keys of Flameshot |
+| [vitro-themes](https://github.com/jvwaldrich0/vitro-themes) | The same glass for Orca, VSCode, Zed, Konsole, Obsidian, qBittorrent and VLC |
 
 ## Get them all
 
@@ -15,7 +16,7 @@ Applications of dark and light glass for KDE Plasma 6, in one place. Each one li
 git clone --recurse-submodules https://github.com/jvwaldrich0/vitro-application
 ```
 
-To install one, run `./install.sh` in its folder. What it needs is in its own README.
+To install one, run `./install.sh` in its folder (`./install.py` for the themes). What it needs is in its own README.
 
 ## Update
 
@@ -28,4 +29,4 @@ git commit -am "Update the applications"
 
 ## License
 
-Each application has its own license, in its repository. All four are GPL-3.0.
+Each application has its own license, in its repository. All of them are GPL-3.0.
