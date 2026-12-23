@@ -8,6 +8,7 @@ Applications of dark and light glass for KDE Plasma 6, in one place. Each one li
 | [vitro-disks](https://github.com/jvwaldrich0/vitro-disks) | A partition manager with the engine of GParted |
 | [vitro-connect](https://github.com/jvwaldrich0/vitro-connect) | A window for KDE Connect |
 | [vitro-shot](https://github.com/jvwaldrich0/vitro-shot) | Screenshots with the tools and the keys of Flameshot |
+| [vitro-tasks](https://github.com/jvwaldrich0/vitro-tasks) | A to-do list, on its own or in step with Todoist |
 | [vitro-themes](https://github.com/jvwaldrich0/vitro-themes) | The same glass for Orca, VSCode, Zed, Konsole, Obsidian, qBittorrent and VLC |
 
 ## Get them all

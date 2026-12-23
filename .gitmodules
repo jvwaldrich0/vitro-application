@@ -18,3 +18,7 @@
 	path = vitro-themes
 	url = https://github.com/jvwaldrich0/vitro-themes.git
 	branch = main
+[submodule "vitro-tasks"]
+	path = vitro-tasks
+	url = https://github.com/jvwaldrich0/vitro-tasks.git
+	branch = main
