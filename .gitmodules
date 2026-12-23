@@ -1,0 +1,16 @@
+[submodule "vitro-calculator"]
+	path = vitro-calculator
+	url = https://github.com/jvwaldrich0/vitro-calculator.git
+	branch = main
+[submodule "vitro-disks"]
+	path = vitro-disks
+	url = https://github.com/jvwaldrich0/vitro-disks.git
+	branch = main
+[submodule "vitro-connect"]
+	path = vitro-connect
+	url = https://github.com/jvwaldrich0/vitro-connect.git
+	branch = main
+[submodule "vitro-shot"]
+	path = vitro-shot
+	url = https://github.com/jvwaldrich0/vitro-shot.git
+	branch = main

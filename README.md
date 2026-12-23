@@ -1,0 +1,31 @@
+# Vitro applications
+
+Applications of dark and light glass for KDE Plasma 6, in one place. Each one lives in its own repository and is here as a submodule. They match [Vitro](https://github.com/jvwaldrich0/vitro), the application style.
+
+| | |
+|---|---|
+| [vitro-calculator](https://github.com/jvwaldrich0/vitro-calculator) | A calculator with basic, scientific, programmer and converter modes |
+| [vitro-disks](https://github.com/jvwaldrich0/vitro-disks) | A partition manager with the engine of GParted |
+| [vitro-connect](https://github.com/jvwaldrich0/vitro-connect) | A window for KDE Connect |
+| [vitro-shot](https://github.com/jvwaldrich0/vitro-shot) | Screenshots with the tools and the keys of Flameshot |
+
+## Get them all
+
+```sh
+git clone --recurse-submodules https://github.com/jvwaldrich0/vitro-application
+```
+
+To install one, run `./install.sh` in its folder. What it needs is in its own README.
+
+## Update
+
+Each submodule stays at a fixed commit. To move them all to the latest `main` of their repositories:
+
+```sh
+git submodule update --init --remote
+git commit -am "Update the applications"
+```
+
+## License
+
+Each application has its own license, in its repository. All four are GPL-3.0.
