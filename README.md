@@ -16,6 +16,7 @@ Applications of dark and light glass for KDE Plasma 6, in one place. Each one li
 | [vitro-markdown](https://github.com/jvwaldrich0/vitro-markdown) | A reader for Markdown that opens nothing behind your back |
 | [vitro-archive](https://github.com/jvwaldrich0/vitro-archive) | An archive manager that never writes over a file of yours |
 | [vitro-clock](https://github.com/jvwaldrich0/vitro-clock) | Alarms, timers, a stopwatch and the world clock, that ring with the window closed |
+| [vitro-calendar](https://github.com/jvwaldrich0/vitro-calendar) | A calendar in step with Google Calendar and CalDAV, that works offline and shows your tasks beside the events |
 | [vitro-themes](https://github.com/jvwaldrich0/vitro-themes) | The same glass for Orca, VSCode, Zed, Konsole, Obsidian, qBittorrent and VLC |
 
 ## Get them all
