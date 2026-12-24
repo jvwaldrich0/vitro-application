@@ -13,6 +13,7 @@ Applications of dark and light glass for KDE Plasma 6, in one place. Each one li
 | [vitro-monitor](https://github.com/jvwaldrich0/vitro-monitor) | A system monitor, by app and by process |
 | [vitro-images](https://github.com/jvwaldrich0/vitro-images) | An image viewer, with crop and turn |
 | [vitro-notepad](https://github.com/jvwaldrich0/vitro-notepad) | A text editor that never loses text |
+| [vitro-markdown](https://github.com/jvwaldrich0/vitro-markdown) | A reader for Markdown that opens nothing behind your back |
 | [vitro-themes](https://github.com/jvwaldrich0/vitro-themes) | The same glass for Orca, VSCode, Zed, Konsole, Obsidian, qBittorrent and VLC |
 
 ## Get them all

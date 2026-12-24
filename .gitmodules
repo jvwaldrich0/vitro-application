@@ -37,3 +37,6 @@
 	path = vitro-notepad
 	url = https://github.com/jvwaldrich0/vitro-notepad.git
 	branch = main
+[submodule "vitro-markdown"]
+	path = vitro-markdown
+	url = https://github.com/jvwaldrich0/vitro-markdown
