@@ -52,3 +52,6 @@
 [submodule "vitro-contacts"]
 	path = vitro-contacts
 	url = https://github.com/jvwaldrich0/vitro-contacts
+[submodule "vitro-logs"]
+	path = vitro-logs
+	url = https://github.com/jvwaldrich0/vitro-logs

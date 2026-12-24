@@ -18,6 +18,7 @@ Applications of dark and light glass for KDE Plasma 6, in one place. Each one li
 | [vitro-clock](https://github.com/jvwaldrich0/vitro-clock) | Alarms, timers, a stopwatch and the world clock, that ring with the window closed |
 | [vitro-calendar](https://github.com/jvwaldrich0/vitro-calendar) | A calendar in step with Google Calendar and CalDAV, that works offline and shows your tasks beside the events |
 | [vitro-contacts](https://github.com/jvwaldrich0/vitro-contacts) | The people you know, in step with Google Contacts and CardDAV, with birthdays and safe merging |
+| [vitro-logs](https://github.com/jvwaldrich0/vitro-logs) | What the computer and its services say, and a notice when one fails |
 | [vitro-themes](https://github.com/jvwaldrich0/vitro-themes) | The same glass for Orca, VSCode, Zed, Konsole, Obsidian, qBittorrent and VLC |
 
 ## Get them all
