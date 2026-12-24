@@ -43,3 +43,6 @@
 [submodule "vitro-archive"]
 	path = vitro-archive
 	url = https://github.com/jvwaldrich0/vitro-archive
+[submodule "vitro-clock"]
+	path = vitro-clock
+	url = https://github.com/jvwaldrich0/vitro-clock
