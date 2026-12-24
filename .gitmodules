@@ -55,3 +55,6 @@
 [submodule "vitro-logs"]
 	path = vitro-logs
 	url = https://github.com/jvwaldrich0/vitro-logs
+[submodule "vitro-cleaner"]
+	path = vitro-cleaner
+	url = https://github.com/jvwaldrich0/vitro-cleaner
