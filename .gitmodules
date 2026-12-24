@@ -49,3 +49,6 @@
 [submodule "vitro-calendar"]
 	path = vitro-calendar
 	url = https://github.com/jvwaldrich0/vitro-calendar
+[submodule "vitro-contacts"]
+	path = vitro-contacts
+	url = https://github.com/jvwaldrich0/vitro-contacts
