@@ -58,3 +58,6 @@
 [submodule "vitro-cleaner"]
 	path = vitro-cleaner
 	url = https://github.com/jvwaldrich0/vitro-cleaner
+[submodule "vitro-convert"]
+	path = vitro-convert
+	url = https://github.com/jvwaldrich0/vitro-convert

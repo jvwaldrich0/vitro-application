@@ -20,6 +20,7 @@ Applications of dark and light glass for KDE Plasma 6, in one place. Each one li
 | [vitro-contacts](https://github.com/jvwaldrich0/vitro-contacts) | The people you know, in step with Google Contacts and CardDAV, with birthdays and safe merging |
 | [vitro-logs](https://github.com/jvwaldrich0/vitro-logs) | What the computer and its services say, and a notice when one fails |
 | [vitro-cleaner](https://github.com/jvwaldrich0/vitro-cleaner) | What takes the room on the disk, and a careful cleaning that shows everything first |
+| [vitro-convert](https://github.com/jvwaldrich0/vitro-convert) | Pictures, videos, sound, PDF and documents into another format; the original stays |
 | [vitro-themes](https://github.com/jvwaldrich0/vitro-themes) | The same glass for Orca, VSCode, Zed, Konsole, Obsidian, qBittorrent and VLC |
 
 ## Get them all
