@@ -26,3 +26,6 @@
 	path = vitro-keepass
 	url = https://github.com/jvwaldrich0/vitro-keepass.git
 	branch = main
+[submodule "vitro-monitor"]
+	path = vitro-monitor
+	url = https://github.com/jvwaldrich0/vitro-monitor.git
