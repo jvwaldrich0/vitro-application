@@ -29,3 +29,7 @@
 [submodule "vitro-monitor"]
 	path = vitro-monitor
 	url = https://github.com/jvwaldrich0/vitro-monitor.git
+[submodule "vitro-images"]
+	path = vitro-images
+	url = https://github.com/jvwaldrich0/vitro-images.git
+	branch = main

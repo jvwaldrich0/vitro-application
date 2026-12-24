@@ -11,6 +11,7 @@ Applications of dark and light glass for KDE Plasma 6, in one place. Each one li
 | [vitro-tasks](https://github.com/jvwaldrich0/vitro-tasks) | A to-do list, on its own or in step with Todoist |
 | [vitro-keepass](https://github.com/jvwaldrich0/vitro-keepass) | A password manager for the vaults of KeePassXC |
 | [vitro-monitor](https://github.com/jvwaldrich0/vitro-monitor) | A system monitor, by app and by process |
+| [vitro-images](https://github.com/jvwaldrich0/vitro-images) | An image viewer, with crop and turn |
 | [vitro-themes](https://github.com/jvwaldrich0/vitro-themes) | The same glass for Orca, VSCode, Zed, Konsole, Obsidian, qBittorrent and VLC |
 
 ## Get them all
