@@ -22,3 +22,7 @@
 	path = vitro-tasks
 	url = https://github.com/jvwaldrich0/vitro-tasks.git
 	branch = main
+[submodule "vitro-keepass"]
+	path = vitro-keepass
+	url = https://github.com/jvwaldrich0/vitro-keepass.git
+	branch = main
