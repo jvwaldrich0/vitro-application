@@ -40,3 +40,6 @@
 [submodule "vitro-markdown"]
 	path = vitro-markdown
 	url = https://github.com/jvwaldrich0/vitro-markdown
+[submodule "vitro-archive"]
+	path = vitro-archive
+	url = https://github.com/jvwaldrich0/vitro-archive
