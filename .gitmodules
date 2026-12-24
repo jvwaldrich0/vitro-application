@@ -33,3 +33,7 @@
 	path = vitro-images
 	url = https://github.com/jvwaldrich0/vitro-images.git
 	branch = main
+[submodule "vitro-notepad"]
+	path = vitro-notepad
+	url = https://github.com/jvwaldrich0/vitro-notepad.git
+	branch = main
