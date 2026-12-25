@@ -70,3 +70,6 @@
 [submodule "vitro-network"]
 	path = vitro-network
 	url = https://github.com/jvwaldrich0/vitro-network
+[submodule "vitro-games"]
+	path = vitro-games
+	url = https://github.com/jvwaldrich0/vitro-games
