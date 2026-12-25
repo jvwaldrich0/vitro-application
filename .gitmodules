@@ -73,3 +73,6 @@
 [submodule "vitro-games"]
 	path = vitro-games
 	url = https://github.com/jvwaldrich0/vitro-games
+[submodule "vitro-firewall"]
+	path = vitro-firewall
+	url = https://github.com/jvwaldrich0/vitro-firewall
