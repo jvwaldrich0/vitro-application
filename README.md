@@ -22,6 +22,7 @@ Applications of dark and light glass for KDE Plasma 6, in one place. Each one li
 | [vitro-cleaner](https://github.com/jvwaldrich0/vitro-cleaner) | What takes the room on the disk, and a careful cleaning that shows everything first |
 | [vitro-convert](https://github.com/jvwaldrich0/vitro-convert) | Pictures, videos, sound, PDF and documents into another format; the original stays |
 | [vitro-store](https://github.com/jvwaldrich0/vitro-store) | Apps, packages, Flatpaks, firmware and updates for Arch Linux, with everything that will change shown before |
+| [vitro-backup](https://github.com/jvwaldrich0/vitro-backup) | Encrypted backups with restic, and restoring that shows first what it will change |
 | [vitro-themes](https://github.com/jvwaldrich0/vitro-themes) | The same glass for Orca, VSCode, Zed, Konsole, Obsidian, qBittorrent and VLC |
 
 ## Get them all

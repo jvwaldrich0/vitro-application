@@ -64,3 +64,6 @@
 [submodule "vitro-store"]
 	path = vitro-store
 	url = https://github.com/jvwaldrich0/vitro-store
+[submodule "vitro-backup"]
+	path = vitro-backup
+	url = https://github.com/jvwaldrich0/vitro-backup
