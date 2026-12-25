@@ -67,3 +67,6 @@
 [submodule "vitro-backup"]
 	path = vitro-backup
 	url = https://github.com/jvwaldrich0/vitro-backup
+[submodule "vitro-network"]
+	path = vitro-network
+	url = https://github.com/jvwaldrich0/vitro-network
