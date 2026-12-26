@@ -26,7 +26,7 @@ Applications of dark and light glass for KDE Plasma 6, in one place. Each one li
 | [vitro-network](https://github.com/jvwaldrich0/vitro-network) | Which programs use the network, which ports are open and which devices are there, without root |
 | [vitro-games](https://github.com/jvwaldrich0/vitro-games) | Your games from Steam, Heroic, Lutris, Bottles and the menu in one window, with their time, and quiet while you play |
 | [vitro-firewall](https://github.com/jvwaldrich0/vitro-firewall) | Who in the network gets to your computer. Every change goes back by itself unless you keep it |
-| [vitro-themes](https://github.com/jvwaldrich0/vitro-themes) | The same glass for Orca, VSCode, Zed, Konsole, Obsidian, qBittorrent, VLC, OpenCode, PdfCraft and WordCraft |
+| [vitro-themes](https://github.com/jvwaldrich0/vitro-themes) | The same glass for Orca, VSCode, Zed, Konsole, Obsidian, qBittorrent, VLC, OpenCode, PdfCraft, WordCraft and DeckCraft |
 
 ## Get them all
 
